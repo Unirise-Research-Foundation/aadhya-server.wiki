@@ -66,7 +66,7 @@ Structured input fields where users provide responses or interact with the syste
 
 ---
 
-## Platform-Wide Accessibility Settings
+### Platform-Wide Accessibility Settings
 
 The Interaction Platform supports **granular accessibility settings** that apply across the entire user experience. These settings are customizable based on the user's specific disability profile and personal preferences, ensuring an inclusive and comfortable interaction for everyone.
 
